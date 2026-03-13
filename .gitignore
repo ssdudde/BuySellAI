@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data_files/*.csv
+outputs/*.png
+saved_models/*.pkl
